@@ -1,6 +1,6 @@
 ---
 title: "The TLS Handshake Outgrew the Packet: Post-Quantum Byte Budgets, Middlebox Drops, and the IW10 Cliff"
-description: "Hybrid ML-KEM key shares push the TLS 1.3 ClientHello past the Ethernet MSS line, and ML-DSA certificate chains push the server flight past Linux's 10-segment initial congestion window. The wire math decides which networks degrade first — a"
+description: "Debug X25519MLKEM768 ClientHello middlebox drops, HRR 2-RTT penalties, and 17 KB ML-DSA IW10 stalls using OpenSSL 3.5, NGINX tiers, and initcwnd 20."
 canonical_url: "https://xsypher.com/article/the-tls-handshake-outgrew-the-packet-post-quantum-byte-budgets-middlebox-drops-and-the-iw10-cliff"
 published_at: "2026-12-13T06:14:50.800Z"
 author: "Ameer Muawiya Khattak"
@@ -20,7 +20,7 @@ cover_image: "https://pub-cb79a088effc4ad3a3636de153e20b63.r2.dev/xsypher/media/
 
 ## Executive Summary
 
-Hybrid ML-KEM key shares push the TLS 1.3 ClientHello past the Ethernet MSS line, and ML-DSA certificate chains push the server flight past Linux's 10-segment initial congestion window. The wire math decides which networks degrade first — a
+Debug X25519MLKEM768 ClientHello middlebox drops, HRR 2-RTT penalties, and 17 KB ML-DSA IW10 stalls using OpenSSL 3.5, NGINX tiers, and initcwnd 20.
 
 ---
 
