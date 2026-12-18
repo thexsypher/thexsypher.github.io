@@ -1,6 +1,6 @@
 ---
 title: "The TLS Handshake Outgrew the Packet: Post-Quantum Byte Budgets, Middlebox Drops, and the IW10 Cliff"
-description: "Debug X25519MLKEM768 ClientHello middlebox drops, HRR 2-RTT penalties, and 17 KB ML-DSA IW10 stalls using OpenSSL 3.5, NGINX tiers, and initcwnd 20."
+description: "IETF RFC 10024 standardizes X25519MLKEM768 (IANA codepoint 0x11EC), combining a 1,184-byte FIPS 203 ML-KEM-768 encapsulation key with a 32-byte X25519 share into a 1,216-byte TLS 1.3 client key_share. Pushing ClientHello payloads to 1,500–1"
 canonical_url: "https://xsypher.com/article/the-tls-handshake-outgrew-the-packet-post-quantum-byte-budgets-middlebox-drops-and-the-iw10-cliff"
 published_at: "2026-12-13T06:14:50.800Z"
 author: "Ameer Muawiya Khattak"
@@ -20,7 +20,7 @@ cover_image: "https://pub-cb79a088effc4ad3a3636de153e20b63.r2.dev/xsypher/media/
 
 ## Executive Summary
 
-Debug X25519MLKEM768 ClientHello middlebox drops, HRR 2-RTT penalties, and 17 KB ML-DSA IW10 stalls using OpenSSL 3.5, NGINX tiers, and initcwnd 20.
+IETF RFC 10024 standardizes X25519MLKEM768 (IANA codepoint 0x11EC), combining a 1,184-byte FIPS 203 ML-KEM-768 encapsulation key with a 32-byte X25519 share into a 1,216-byte TLS 1.3 client key_share. Pushing ClientHello payloads to 1,500–1
 
 ---
 

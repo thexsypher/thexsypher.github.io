@@ -1,6 +1,6 @@
 ---
 title: "How Much RAM Do You Actually Need in a Laptop?"
-description: "8GB, 16GB, 32GB, or more? A plain breakdown of real-world RAM needs for browsing, office work, coding, gaming, and video editing in 2026."
+description: "What 8GB, 16GB, and 32GB really mean day to day — and why you may not be able to add more later."
 canonical_url: "https://xsypher.com/article/how-much-ram-do-you-actually-need-in-a-laptop"
 published_at: "2026-10-13T21:15:21.083Z"
 author: "Tariq Jameel"
@@ -20,7 +20,7 @@ cover_image: "https://pub-cb79a088effc4ad3a3636de153e20b63.r2.dev/xsypher/articl
 
 ## Executive Summary
 
-8GB, 16GB, 32GB, or more? A plain breakdown of real-world RAM needs for browsing, office work, coding, gaming, and video editing in 2026.
+What 8GB, 16GB, and 32GB really mean day to day — and why you may not be able to add more later.
 
 ---
 
