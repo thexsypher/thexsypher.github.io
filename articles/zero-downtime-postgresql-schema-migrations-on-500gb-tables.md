@@ -4,8 +4,8 @@ description: "A 2ms ALTER TABLE can still cause an outage. Use 50ms lock timeout
 canonical_url: "https://xsypher.com/article/zero-downtime-postgresql-schema-migrations-on-500gb-tables"
 published_at: "2026-11-06T17:24:22.384Z"
 author: "Khizar Muzammil"
-category: "How to"
-category_slug: "how-to"
+category: "Systems"
+category_slug: "systems"
 tags:
   - "postgresql"
   - "pgbouncer"
@@ -28,5 +28,5 @@ A 2ms ALTER TABLE can still cause an outage. Use 50ms lock timeouts, NOT VALID c
 Read the full analysis, verified benchmarks, and interactive system models on **[xSypher: Zero-Downtime PostgreSQL Schema Migrations on 500GB+ Tables](https://xsypher.com/article/zero-downtime-postgresql-schema-migrations-on-500gb-tables)**.
 
 - **Canonical Reference:** [https://xsypher.com/article/zero-downtime-postgresql-schema-migrations-on-500gb-tables](https://xsypher.com/article/zero-downtime-postgresql-schema-migrations-on-500gb-tables)
-- **Editorial Vertical:** [How to](https://xsypher.com/category/how-to)
+- **Editorial Vertical:** [Systems](https://xsypher.com/category/systems)
 - **Publisher:** [xSypher Media](https://xsypher.com)

@@ -4,8 +4,8 @@ description: "Each style wins one axis and loses another. How caching, schema ch
 canonical_url: "https://xsypher.com/article/rest-vs-graphql-vs-grpc-choosing-the-right-api-architecture"
 published_at: "2026-10-13T23:48:54.839Z"
 author: "Anwar Iqbal Dawar"
-category: "Programming"
-category_slug: "programming"
+category: "Systems"
+category_slug: "systems"
 tags:
   - "rest"
   - "graphql"
@@ -28,5 +28,5 @@ Each style wins one axis and loses another. How caching, schema change, clients,
 Read the full analysis, verified benchmarks, and interactive system models on **[xSypher: REST vs GraphQL vs gRPC: Choosing the Right API Architecture](https://xsypher.com/article/rest-vs-graphql-vs-grpc-choosing-the-right-api-architecture)**.
 
 - **Canonical Reference:** [https://xsypher.com/article/rest-vs-graphql-vs-grpc-choosing-the-right-api-architecture](https://xsypher.com/article/rest-vs-graphql-vs-grpc-choosing-the-right-api-architecture)
-- **Editorial Vertical:** [Programming](https://xsypher.com/category/programming)
+- **Editorial Vertical:** [Systems](https://xsypher.com/category/systems)
 - **Publisher:** [xSypher Media](https://xsypher.com)

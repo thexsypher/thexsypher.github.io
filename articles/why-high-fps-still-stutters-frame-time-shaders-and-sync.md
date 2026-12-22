@@ -4,8 +4,8 @@ description: "A 140 FPS average hides 100 ms frame-time spikes. Use PresentMon t
 canonical_url: "https://xsypher.com/article/why-high-fps-still-stutters-frame-time-shaders-and-sync"
 published_at: "2026-10-17T22:56:13.277Z"
 author: "Ameer Muawiya Khattak"
-category: "Gaming"
-category_slug: "gaming"
+category: "Systems"
+category_slug: "systems"
 tags:
   - "frame pacing"
   - "1% lows"
@@ -28,5 +28,5 @@ A 140 FPS average hides 100 ms frame-time spikes. Use PresentMon to isolate shad
 Read the full analysis, verified benchmarks, and interactive system models on **[xSypher: Why High FPS Still Stutters: Frame Time, Shaders, and Sync](https://xsypher.com/article/why-high-fps-still-stutters-frame-time-shaders-and-sync)**.
 
 - **Canonical Reference:** [https://xsypher.com/article/why-high-fps-still-stutters-frame-time-shaders-and-sync](https://xsypher.com/article/why-high-fps-still-stutters-frame-time-shaders-and-sync)
-- **Editorial Vertical:** [Gaming](https://xsypher.com/category/gaming)
+- **Editorial Vertical:** [Systems](https://xsypher.com/category/systems)
 - **Publisher:** [xSypher Media](https://xsypher.com)

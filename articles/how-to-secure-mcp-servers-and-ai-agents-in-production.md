@@ -4,8 +4,8 @@ description: "Tool poisoning, token passthrough, and unpinned npm installs break
 canonical_url: "https://xsypher.com/article/how-to-secure-mcp-servers-and-ai-agents-in-production"
 published_at: "2026-10-18T06:00:39.939Z"
 author: "Anwar Iqbal Dawar"
-category: "Cybersecurity"
-category_slug: "cybersecurity"
+category: "AI Systems"
+category_slug: "ai-systems"
 tags:
   - "model context protocol"
   - "mcp security"
@@ -28,5 +28,5 @@ Tool poisoning, token passthrough, and unpinned npm installs break agents after 
 Read the full analysis, verified benchmarks, and interactive system models on **[xSypher: How to Secure MCP Servers and AI Agents in Production](https://xsypher.com/article/how-to-secure-mcp-servers-and-ai-agents-in-production)**.
 
 - **Canonical Reference:** [https://xsypher.com/article/how-to-secure-mcp-servers-and-ai-agents-in-production](https://xsypher.com/article/how-to-secure-mcp-servers-and-ai-agents-in-production)
-- **Editorial Vertical:** [Cybersecurity](https://xsypher.com/category/cybersecurity)
+- **Editorial Vertical:** [AI Systems](https://xsypher.com/category/ai-systems)
 - **Publisher:** [xSypher Media](https://xsypher.com)

@@ -4,8 +4,8 @@ description: "A per-seat decision model for mixed estates choosing between $122-
 canonical_url: "https://xsypher.com/article/windows-10-esu-year-2-pay-upgrade-or-replace"
 published_at: "2026-10-05T10:44:56.602Z"
 author: "Ameer Muawiya Khattak"
-category: "Software"
-category_slug: "software"
+category: "Cloud & Infra"
+category_slug: "cloud-infra"
 tags:
   - "windows 10 esu"
   - "windows 11 upgrade"
@@ -28,5 +28,5 @@ A per-seat decision model for mixed estates choosing between $122-per-device ren
 Read the full analysis, verified benchmarks, and interactive system models on **[xSypher: Windows 10 ESU Year 2: Pay, Upgrade or Replace](https://xsypher.com/article/windows-10-esu-year-2-pay-upgrade-or-replace)**.
 
 - **Canonical Reference:** [https://xsypher.com/article/windows-10-esu-year-2-pay-upgrade-or-replace](https://xsypher.com/article/windows-10-esu-year-2-pay-upgrade-or-replace)
-- **Editorial Vertical:** [Software](https://xsypher.com/category/software)
+- **Editorial Vertical:** [Cloud & Infra](https://xsypher.com/category/cloud-infra)
 - **Publisher:** [xSypher Media](https://xsypher.com)

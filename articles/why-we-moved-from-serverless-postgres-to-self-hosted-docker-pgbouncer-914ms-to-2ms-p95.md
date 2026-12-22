@@ -4,8 +4,8 @@ description: "Where the 914ms actually went, what same-region configuration alre
 canonical_url: "https://xsypher.com/article/why-we-moved-from-serverless-postgres-to-self-hosted-docker-pgbouncer-914ms-to-2ms-p95"
 published_at: "2026-10-25T04:58:02.892Z"
 author: "Tariq Jameel"
-category: "Programming"
-category_slug: "programming"
+category: "Cloud & Infra"
+category_slug: "cloud-infra"
 tags:
   - "postgresql"
   - "pgbouncer"
@@ -28,5 +28,5 @@ Where the 914ms actually went, what same-region configuration already fixes, and
 Read the full analysis, verified benchmarks, and interactive system models on **[xSypher: Why We Moved from Serverless Postgres to Self-Hosted Docker + PgBouncer (914ms to 2ms p95)](https://xsypher.com/article/why-we-moved-from-serverless-postgres-to-self-hosted-docker-pgbouncer-914ms-to-2ms-p95)**.
 
 - **Canonical Reference:** [https://xsypher.com/article/why-we-moved-from-serverless-postgres-to-self-hosted-docker-pgbouncer-914ms-to-2ms-p95](https://xsypher.com/article/why-we-moved-from-serverless-postgres-to-self-hosted-docker-pgbouncer-914ms-to-2ms-p95)
-- **Editorial Vertical:** [Programming](https://xsypher.com/category/programming)
+- **Editorial Vertical:** [Cloud & Infra](https://xsypher.com/category/cloud-infra)
 - **Publisher:** [xSypher Media](https://xsypher.com)

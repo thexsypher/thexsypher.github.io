@@ -4,8 +4,8 @@ description: "When keeping models on your own hardware pays off, and when it qui
 canonical_url: "https://xsypher.com/article/local-ai-vs-cloud-ai-which-one-fits-your-work"
 published_at: "2026-10-12T23:38:01.093Z"
 author: "Anwar Iqbal Dawar"
-category: "Ai"
-category_slug: "ai"
+category: "AI Systems"
+category_slug: "ai-systems"
 tags:
   - "local llm"
   - "cloud ai"
@@ -28,5 +28,5 @@ When keeping models on your own hardware pays off, and when it quietly costs mor
 Read the full analysis, verified benchmarks, and interactive system models on **[xSypher: Local AI vs Cloud AI: Which One Fits Your Work?](https://xsypher.com/article/local-ai-vs-cloud-ai-which-one-fits-your-work)**.
 
 - **Canonical Reference:** [https://xsypher.com/article/local-ai-vs-cloud-ai-which-one-fits-your-work](https://xsypher.com/article/local-ai-vs-cloud-ai-which-one-fits-your-work)
-- **Editorial Vertical:** [Ai](https://xsypher.com/category/ai)
+- **Editorial Vertical:** [AI Systems](https://xsypher.com/category/ai-systems)
 - **Publisher:** [xSypher Media](https://xsypher.com)

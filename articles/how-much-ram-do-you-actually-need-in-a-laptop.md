@@ -4,8 +4,8 @@ description: "What 8GB, 16GB, and 32GB really mean day to day — and why you ma
 canonical_url: "https://xsypher.com/article/how-much-ram-do-you-actually-need-in-a-laptop"
 published_at: "2026-10-13T21:15:21.083Z"
 author: "Tariq Jameel"
-category: "Gadgets"
-category_slug: "gadgets"
+category: "Systems"
+category_slug: "systems"
 tags:
   - "soldered ram"
   - "lpddr5x"
@@ -28,5 +28,5 @@ What 8GB, 16GB, and 32GB really mean day to day — and why you may not be able 
 Read the full analysis, verified benchmarks, and interactive system models on **[xSypher: How Much RAM Do You Actually Need in a Laptop?](https://xsypher.com/article/how-much-ram-do-you-actually-need-in-a-laptop)**.
 
 - **Canonical Reference:** [https://xsypher.com/article/how-much-ram-do-you-actually-need-in-a-laptop](https://xsypher.com/article/how-much-ram-do-you-actually-need-in-a-laptop)
-- **Editorial Vertical:** [Gadgets](https://xsypher.com/category/gadgets)
+- **Editorial Vertical:** [Systems](https://xsypher.com/category/systems)
 - **Publisher:** [xSypher Media](https://xsypher.com)
