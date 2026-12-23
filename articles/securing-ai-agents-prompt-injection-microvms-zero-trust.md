@@ -7,10 +7,10 @@ author: "Anwar Iqbal Dawar"
 category: "AI Systems"
 category_slug: "ai-systems"
 tags:
+  - "ai agent sandbox"
   - "camel architecture"
-  - "mcp tool poisoning"
-  - "firecracker microvm"
   - "google gvisor"
+  - "indirect prompt injection"
 cover_image: "https://pub-cb79a088effc4ad3a3636de153e20b63.r2.dev/xsypher/articles/2026/10/724f3e60-4b8b-4551-b05f-5e13c1fb9699.webp"
 ---
 
