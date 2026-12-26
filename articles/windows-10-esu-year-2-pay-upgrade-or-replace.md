@@ -7,9 +7,9 @@ author: "Ameer Muawiya Khattak"
 category: "Cloud & Infra"
 category_slug: "cloud-infra"
 tags:
-  - "windows"
+  - "windows 10 esu"
+  - "windows 10"
   - "mircosoft"
-  - "microsoft licensing"
   - "windows 11 upgrade"
 cover_image: "https://pub-cb79a088effc4ad3a3636de153e20b63.r2.dev/xsypher/articles/2026/10/60926a7e-d6c9-4164-98b4-d449c9ae9ebe.webp"
 ---
