@@ -11,7 +11,7 @@ tags:
   - "nginx"
   - "quic"
   - "• post-quantum-cryptography"
-cover_image: "https://pub-cb79a088effc4ad3a3636de153e20b63.r2.dev/xsypher/media/2026/12/0d14e669-b9e2-450d-ac30-75e26b2462c3.webp"
+cover_image: "https://cdn.xsypher.com/xsypher/media/2026/12/0d14e669-b9e2-450d-ac30-75e26b2462c3.webp"
 ---
 
 # The TLS Handshake Outgrew the Packet: Post-Quantum Byte Budgets, Middlebox Drops, and the IW10 Cliff

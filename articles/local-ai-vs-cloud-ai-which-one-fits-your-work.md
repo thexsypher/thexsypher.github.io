@@ -11,7 +11,7 @@ tags:
   - "gpu requirements"
   - "inference costs"
   - "cloud ai"
-cover_image: "https://pub-cb79a088effc4ad3a3636de153e20b63.r2.dev/xsypher/articles/2026/10/fcb0ba22-42a9-4c95-b4e9-d99bd451877d.webp"
+cover_image: "https://cdn.xsypher.com/xsypher/articles/2026/10/fcb0ba22-42a9-4c95-b4e9-d99bd451877d.webp"
 ---
 
 # Local AI vs Cloud AI: Which One Fits Your Work?

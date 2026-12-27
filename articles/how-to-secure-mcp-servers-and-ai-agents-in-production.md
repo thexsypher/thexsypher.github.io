@@ -11,7 +11,7 @@ tags:
   - "indirect prompt injection"
   - "firecracker microvm"
   - "oauth 2.1"
-cover_image: "https://pub-cb79a088effc4ad3a3636de153e20b63.r2.dev/xsypher/articles/2026/10/a45a2217-dcb6-49b3-8307-64936a221210.webp"
+cover_image: "https://cdn.xsypher.com/xsypher/articles/2026/10/a45a2217-dcb6-49b3-8307-64936a221210.webp"
 ---
 
 # How to Secure MCP Servers and AI Agents in Production

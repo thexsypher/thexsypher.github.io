@@ -11,7 +11,7 @@ tags:
   - "postgresql"
   - "prisma"
   - "serverless"
-cover_image: "https://pub-cb79a088effc4ad3a3636de153e20b63.r2.dev/xsypher/articles/2026/10/b2074f8e-26d4-4b91-be20-3e7d06651ddc.webp"
+cover_image: "https://cdn.xsypher.com/xsypher/articles/2026/10/b2074f8e-26d4-4b91-be20-3e7d06651ddc.webp"
 ---
 
 # Why We Moved from Serverless Postgres to Self-Hosted Docker + PgBouncer (914ms to 2ms p95)

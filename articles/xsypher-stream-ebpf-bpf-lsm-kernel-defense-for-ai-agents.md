@@ -11,7 +11,7 @@ tags:
   - "bpf lsm"
   - "zero-trust"
   - "ebpf"
-cover_image: "https://pub-cb79a088effc4ad3a3636de153e20b63.r2.dev/xsypher/articles/2026/10/54ccbcc5-dc4d-48bd-a771-458a5d0f2de5.webp"
+cover_image: "https://cdn.xsypher.com/xsypher/articles/2026/10/54ccbcc5-dc4d-48bd-a771-458a5d0f2de5.webp"
 ---
 
 # xSypher-Stream: Inline eBPF & BPF LSM Kernel Defense for AI Agent Hosts

@@ -11,7 +11,7 @@ tags:
   - "grpc"
   - "graphql"
   - "microservices"
-cover_image: "https://pub-cb79a088effc4ad3a3636de153e20b63.r2.dev/xsypher/articles/2026/10/eebde01e-aef3-426a-a7e1-03428343bee7.webp"
+cover_image: "https://cdn.xsypher.com/xsypher/articles/2026/10/eebde01e-aef3-426a-a7e1-03428343bee7.webp"
 ---
 
 # REST vs GraphQL vs gRPC: Choosing the Right API Architecture

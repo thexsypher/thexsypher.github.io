@@ -11,7 +11,7 @@ tags:
   - "ai fact-checking"
   - "ai hallucinations"
   - "rag"
-cover_image: "https://pub-cb79a088effc4ad3a3636de153e20b63.r2.dev/xsypher/articles/2026/10/d0b12bb3-98b3-419f-906c-2c6d1abb69c9.webp"
+cover_image: "https://cdn.xsypher.com/xsypher/articles/2026/10/d0b12bb3-98b3-419f-906c-2c6d1abb69c9.webp"
 ---
 
 # Why AI Hallucinates and How to Catch It Before It Costs You

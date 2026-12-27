@@ -11,7 +11,7 @@ tags:
   - "windows 10"
   - "mircosoft"
   - "windows 11 upgrade"
-cover_image: "https://pub-cb79a088effc4ad3a3636de153e20b63.r2.dev/xsypher/articles/2026/10/60926a7e-d6c9-4164-98b4-d449c9ae9ebe.webp"
+cover_image: "https://cdn.xsypher.com/xsypher/articles/2026/10/60926a7e-d6c9-4164-98b4-d449c9ae9ebe.webp"
 ---
 
 # Windows 10 ESU Year 2: Pay, Upgrade or Replace
