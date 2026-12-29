@@ -1,0 +1,92 @@
+name: Sync xSypher Tools & Publications Portal
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/sync-xsypher-content.mjs"
+      - ".github/workflows/sync-xsypher.yml"
+      - "data/xsypher-index.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: xsypher-portal-sync
+  cancel-in-progress: false
+
+jobs:
+  sync-and-build:
+    name: Sync Live Indexed Content, OPSEC Check & Deploy Pages
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Sync & build static portal
+        env:
+          SITE_URL: "https://xsypher.com"
+          MAX_PUBLICATIONS: "12"
+          SYNC_CONCURRENCY: "4"
+        run: node scripts/sync-xsypher-content.mjs
+
+      - name: Verify OPSEC, dofollow links & JSON-LD integrity
+        run: |
+          set -euo pipefail
+          node -e '
+            const fs = require("fs");
+            const html = fs.readFileSync("index.html", "utf8");
+            const forbidden = [
+              /lib\/scoring-engine\.ts/i,
+              /lib\/scoringEngine\.ts/i,
+              /lib\/storage\.ts/i,
+              /docker-compose\.prod\.yml/i,
+              /BenchmarkLeaderboard/,
+              /package\.json/,
+              /R2 storage plumbing/i,
+              /12 Coverage Desks/i,
+              /PostgreSQL\s+18/i,
+              /PgBouncer\s+1\.26/i,
+              /unstable_cache/,
+              /xaypher/i,
+              /xSupher/i,
+            ];
+            for (const re of forbidden) {
+              if (re.test(html)) throw new Error("OPSEC leak detected: " + re);
+            }
+            if (/<a[^>]+rel=["\x27][^"\x27]*(nofollow|sponsored|ugc)/i.test(html)) {
+              throw new Error("Disallowed rel attribute on anchor link");
+            }
+            const ld = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+            if (ld.length < 2) throw new Error("Expected >=2 JSON-LD blocks");
+            for (const m of ld) JSON.parse(m[1]);
+            for (const f of ["robots.txt", "sitemap.xml", "llms.txt", "data/xsypher-index.json"]) {
+              if (!fs.existsSync(f) || fs.statSync(f).size === 0) throw new Error("Missing output: " + f);
+            }
+            console.log("OPSEC & SEO invariants PASSED (" + ld.length + " JSON-LD blocks).");
+          '
+
+      - name: Commit & push only if diff exists
+        run: |
+          set -euo pipefail
+          git add data/xsypher-index.json index.html sitemap.xml llms.txt robots.txt
+          if git diff --cached --quiet; then
+            echo "No content changes detected — skipping commit."
+            exit 0
+          fi
+          git config user.name "xSypher Portal Bot"
+          git config user.email "bot@xsypher.com"
+          git commit -m "chore(portal): sync live tools & publications [$(date -u +'%Y-%m-%d %H:%M UTC')]"
+          git push origin HEAD:main

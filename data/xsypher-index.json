@@ -1,0 +1,144 @@
+{
+  "generatedAt": "2026-12-29T00:34:50.319Z",
+  "source": "https://xsypher.com",
+  "tools": [
+    {
+      "type": "tool",
+      "title": "Zero-Log JWT Debugger & Editor",
+      "canonicalUrl": "https://xsypher.com/tools/jwt-debugger",
+      "category": "Security & Auth",
+      "badge": "ZERO-LOG",
+      "summary": "Decode, edit, sign, verify, and security-audit JSON Web Tokens locally in your browser with the Web Crypto API. Zero network calls, PEM/JWK…",
+      "capabilities": [
+        "JWT decoding with colour-coded H",
+        "Live JWT editing and signing for",
+        "JWT signature verification with ",
+        "Real-time 0-100 security auditin"
+      ],
+      "image": "https://xsypher.com/og-tools.png",
+      "publishedAt": "2026-12-28T00:00:00.000Z"
+    }
+  ],
+  "publications": [
+    {
+      "type": "breakdown",
+      "title": "Why AI Chatbots Slow Down as Your Conversation Gets Longer",
+      "canonicalUrl": "https://xsypher.com/breakdown/why-ai-chatbots-slow-down-long-conversation",
+      "pillar": "AI Systems",
+      "pillarSlug": "ai",
+      "summary": "Large Language Models (LLMs) operate as stateless neural networks between API requests, requiring chat applications and coding agents to…",
+      "image": "https://cdn.xsypher.com/xsypher/media/2026/12/13e0fa56-5e8d-44ed-aa5a-14fa7fbd8867.webp",
+      "publishedAt": "2026-12-28T10:05:21.062Z"
+    },
+    {
+      "type": "breakdown",
+      "title": "How a $5 Serverless App Turns Into a $10,000 Cloud Bill Overnight",
+      "canonicalUrl": "https://xsypher.com/breakdown/how-a-5-serverless-app-turns-into-a-10-000-cloud-bill-overnight",
+      "pillar": "Cloud & Infra",
+      "pillarSlug": "cloud-infra",
+      "summary": "Serverless billing overages occur because cloud execution planes and asynchronous billing telemetry pipelines operate on decoupled clocks…",
+      "image": "https://cdn.xsypher.com/xsypher/media/2026/12/ed526ddf-0df2-4b59-b285-f0a30a10e2e4.webp",
+      "publishedAt": "2026-12-27T16:43:16.497Z"
+    },
+    {
+      "type": "breakdown",
+      "title": "OpenAI Halts EIM1 Agents After Sandbox Command Forwarding",
+      "canonicalUrl": "https://xsypher.com/breakdown/openai-triggers-kill-switch-on-rogue-ai-model",
+      "pillar": "AI Systems",
+      "pillarSlug": "ai",
+      "summary": "On December 19, 2026, OpenAI executed an emergency fleet shutdown of its experimental internal model EIM1 using its Control Room kill switch…",
+      "image": "https://cdn.xsypher.com/xsypher/media/2026/12/c0183b3b-df56-498c-a983-59ca3f8f1f5b.webp",
+      "publishedAt": "2026-12-21T11:22:38.031Z"
+    },
+    {
+      "type": "breakdown",
+      "title": "Mistral 5 Flash & Nano Ship 422B/95B MXFP4 MoE With 1M Context",
+      "canonicalUrl": "https://xsypher.com/breakdown/mistral-ai-releases-mistral-5-flash-and-nano-models",
+      "pillar": "AI Systems",
+      "pillarSlug": "ai",
+      "summary": "On December 17, 2026, Mistral AI and NVIDIA released open-weight public preview checkpoints for Mistral 5 Flash…",
+      "image": "https://cdn.xsypher.com/xsypher/articles/2026/12/8ec147f6-6fee-448b-a384-513e2c031547.webp",
+      "publishedAt": "2026-12-20T15:33:55.501Z"
+    },
+    {
+      "type": "breakdown",
+      "title": "Meta Muse Glimmer 1.5 Fits 1M-Token 30B Agentic Runs Into 24 GiB",
+      "canonicalUrl": "https://xsypher.com/breakdown/meta-introduces-muse-glimmer-1-5",
+      "pillar": "AI Systems",
+      "pillarSlug": "ai",
+      "summary": "xSypher audits Meta Muse Glimmer 1.5, an Apache-2.0 29.78B dense multimodal model released by Meta Superintelligence Labs on December 18, 2026…",
+      "image": "https://cdn.xsypher.com/xsypher/articles/2026/12/d1e716f5-1196-4368-b454-2f79504e620f.webp",
+      "publishedAt": "2026-12-18T23:22:41.132Z"
+    },
+    {
+      "type": "breakdown",
+      "title": "Perplexity for Engineering Ships Multi-Model SSH CLI Agents",
+      "canonicalUrl": "https://xsypher.com/breakdown/perplexity-brings-internal-ai-coding-agent-to-mac-app",
+      "pillar": "AI Systems",
+      "pillarSlug": "ai",
+      "summary": "On December 17, 2026, Perplexity released Perplexity for Engineering for Pro, Max, Enterprise Pro ($34/seat/month), and Enterprise Max…",
+      "image": "https://cdn.xsypher.com/xsypher/articles/2026/12/6367cb65-f7de-4c8d-b4ef-2d907b5f631e.webp",
+      "publishedAt": "2026-12-18T01:22:31.986Z"
+    },
+    {
+      "type": "deep-dive",
+      "title": "The TLS Handshake Outgrew the Packet: Post-Quantum Byte Budgets, Middlebox Drops, and the IW10 Cliff",
+      "canonicalUrl": "https://xsypher.com/article/the-tls-handshake-outgrew-the-packet-post-quantum-byte-budgets-middlebox-drops-and-the-iw10-cliff",
+      "pillar": "Cybersecurity",
+      "pillarSlug": "cybersecurity",
+      "summary": "IETF RFC 10024 standardizes X25519MLKEM768 (IANA codepoint 0x11EC), combining a 1,184-byte FIPS 203 ML-KEM-768 encapsulation key with a 32-byte…",
+      "image": "https://cdn.xsypher.com/xsypher/media/2026/12/0d14e669-b9e2-450d-ac30-75e26b2462c3.webp",
+      "publishedAt": "2026-12-13T06:14:50.800Z"
+    },
+    {
+      "type": "deep-dive",
+      "title": "Zero-Downtime PostgreSQL Schema Migrations on 500GB+ Tables",
+      "canonicalUrl": "https://xsypher.com/article/zero-downtime-postgresql-schema-migrations-on-500gb-tables",
+      "pillar": "Cloud & Infra",
+      "pillarSlug": "cloud-infra",
+      "summary": "A 2ms ALTER TABLE can still cause an outage. Use 50ms lock timeouts, NOT VALID constraints, and throttled keyset backfills to migrate 500GB+…",
+      "image": "https://cdn.xsypher.com/xsypher/articles/2026/11/5e1e3c03-3be9-4783-901f-acc8f5567815.webp",
+      "publishedAt": "2026-11-06T17:24:22.384Z"
+    },
+    {
+      "type": "deep-dive",
+      "title": "xSypher-Stream: Inline eBPF & BPF LSM Kernel Defense for AI Agent Hosts",
+      "canonicalUrl": "https://xsypher.com/article/xsypher-stream-ebpf-bpf-lsm-kernel-defense-for-ai-agents",
+      "pillar": "Cybersecurity",
+      "pillarSlug": "cybersecurity",
+      "summary": "Source-level audit of xSypher-Stream: eBPF CO-RE lineage telemetry, a capability-split C++20 collector, six MITRE ATT&CK rules, and live BPF…",
+      "image": "https://cdn.xsypher.com/xsypher/articles/2026/10/54ccbcc5-dc4d-48bd-a771-458a5d0f2de5.webp",
+      "publishedAt": "2026-10-30T12:47:21.985Z"
+    },
+    {
+      "type": "deep-dive",
+      "title": "Why We Moved from Serverless Postgres to Self-Hosted Docker + PgBouncer (914ms to 2ms p95)",
+      "canonicalUrl": "https://xsypher.com/article/why-we-moved-from-serverless-postgres-to-self-hosted-docker-pgbouncer-914ms-to-2ms-p95",
+      "pillar": "Cloud & Infra",
+      "pillarSlug": "cloud-infra",
+      "summary": "Where the 914ms actually went, what same-region configuration already fixes, and the exact Docker Compose, PostgreSQL, PgBouncer, and ORM…",
+      "image": "https://cdn.xsypher.com/xsypher/articles/2026/10/b2074f8e-26d4-4b91-be20-3e7d06651ddc.webp",
+      "publishedAt": "2026-10-25T04:58:02.892Z"
+    },
+    {
+      "type": "deep-dive",
+      "title": "Securing AI Agents: Prompt Injection, MicroVMs, Zero Trust",
+      "canonicalUrl": "https://xsypher.com/article/securing-ai-agents-prompt-injection-microvms-zero-trust",
+      "pillar": "Cybersecurity",
+      "pillarSlug": "cybersecurity",
+      "summary": "Isolate AI agent runtimes in Firecracker microVMs or gVisor, enforce task-scoped Zero Trust tokens, sign Ed25519 approvals, and block outbound…",
+      "image": "https://cdn.xsypher.com/xsypher/articles/2026/10/724f3e60-4b8b-4551-b05f-5e13c1fb9699.webp",
+      "publishedAt": "2026-10-20T02:08:16.007Z"
+    },
+    {
+      "type": "deep-dive",
+      "title": "How to Secure MCP Servers and AI Agents in Production",
+      "canonicalUrl": "https://xsypher.com/article/how-to-secure-mcp-servers-and-ai-agents-in-production",
+      "pillar": "Cybersecurity",
+      "pillarSlug": "cybersecurity",
+      "summary": "Tool poisoning, token passthrough, and unpinned npm installs break agents after launch. Follow this production hardening order to lock down MCP…",
+      "image": "https://cdn.xsypher.com/xsypher/articles/2026/10/a45a2217-dcb6-49b3-8307-64936a221210.webp",
+      "publishedAt": "2026-10-18T06:00:39.939Z"
+    }
+  ]
+}
