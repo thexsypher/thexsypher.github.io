@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-12-29T14:53:17.814Z",
+  "generatedAt": "2026-12-29T23:25:22.308Z",
   "source": "https://xsypher.com",
   "tools": [
+    {
+      "type": "tool",
+      "title": "Zero-Log JSON & YAML Security Workbench",
+      "canonicalUrl": "https://xsypher.com/tools/json-yaml-inspector",
+      "category": "Security & Auth",
+      "badge": "ZERO-LOG",
+      "summary": "Inspect, auto-repair, redact secrets and generate TypeScript/Zod schemas from JSON & YAML 1.2 entirely in your browser RAM. Catch unsafe 64-bit…",
+      "capabilities": [
+        "Raw-text JSON scanning before JS",
+        "Deterministic AUTO-REPAIR for Ma",
+        "YAML 1.2 parsing with safe core ",
+        "AI-safe secret redaction in refe"
+      ],
+      "image": "https://xsypher.com/tools/json-yaml-inspector/opengraph-image",
+      "publishedAt": "2026-12-29T00:00:00.000Z"
+    },
     {
       "type": "tool",
       "title": "Zero-Log JWT Debugger & Editor",
@@ -15,11 +31,41 @@
         "JWT signature verification with ",
         "Real-time 0-100 security auditin"
       ],
-      "image": "https://xsypher.com/og-tools.png",
+      "image": "https://xsypher.com/tools/jwt-debugger/opengraph-image",
       "publishedAt": "2026-12-28T00:00:00.000Z"
     }
   ],
   "publications": [
+    {
+      "type": "breakdown",
+      "title": "How One Healthy Docker Container Quietly Crashes Your VPS",
+      "canonicalUrl": "https://xsypher.com/breakdown/how-one-healthy-docker-container-quietly-crashes-your-vps",
+      "pillar": "Cybersecurity",
+      "pillarSlug": "cybersecurity",
+      "summary": "Docker Engine defaults every container to the json-file logging driver with max-size set to -1, appending stdout and stderr streams with…",
+      "image": "https://cdn.xsypher.com/xsypher/media/2026/12/e0c9ff74-0d22-4b3f-b72c-69a2d4041553.webp",
+      "publishedAt": "2026-12-29T21:59:35.320Z"
+    },
+    {
+      "type": "deep-dive",
+      "title": "The TLS Handshake Outgrew the Packet: Post-Quantum Byte Budgets, Middlebox Drops, and the IW10 Cliff",
+      "canonicalUrl": "https://xsypher.com/article/the-tls-handshake-outgrew-the-packet-post-quantum-byte-budgets-middlebox-drops-and-the-iw10-cliff",
+      "pillar": "Cybersecurity",
+      "pillarSlug": "cybersecurity",
+      "summary": "IETF RFC 10024 standardizes X25519MLKEM768 (IANA codepoint 0x11EC), combining a 1,184-byte FIPS 203 ML-KEM-768 encapsulation key with a 32-byte…",
+      "image": "https://cdn.xsypher.com/xsypher/media/2026/12/0d14e669-b9e2-450d-ac30-75e26b2462c3.webp",
+      "publishedAt": "2026-12-29T19:14:08.028Z"
+    },
+    {
+      "type": "breakdown",
+      "title": "Why 127.0.0.1 Cannot Protect Local Servers From Browser Tabs",
+      "canonicalUrl": "https://xsypher.com/breakdown/localhost-dns-rebinding-browser-attacks",
+      "pillar": "Cybersecurity",
+      "pillarSlug": "cybersecurity",
+      "summary": "Binding local services to the 127.0.0.1 loopback interface blocks external network adapters and router traffic, yet fails to isolate sockets…",
+      "image": "https://cdn.xsypher.com/xsypher/media/2026/12/08d0bd15-fddb-429f-a72d-cc7ca82e8a1d.webp",
+      "publishedAt": "2026-12-29T17:41:53.387Z"
+    },
     {
       "type": "breakdown",
       "title": "Why AI Chatbots Slow Down as Your Conversation Gets Longer",
@@ -82,16 +128,6 @@
     },
     {
       "type": "deep-dive",
-      "title": "The TLS Handshake Outgrew the Packet: Post-Quantum Byte Budgets, Middlebox Drops, and the IW10 Cliff",
-      "canonicalUrl": "https://xsypher.com/article/the-tls-handshake-outgrew-the-packet-post-quantum-byte-budgets-middlebox-drops-and-the-iw10-cliff",
-      "pillar": "Cybersecurity",
-      "pillarSlug": "cybersecurity",
-      "summary": "IETF RFC 10024 standardizes X25519MLKEM768 (IANA codepoint 0x11EC), combining a 1,184-byte FIPS 203 ML-KEM-768 encapsulation key with a 32-byte…",
-      "image": "https://cdn.xsypher.com/xsypher/media/2026/12/0d14e669-b9e2-450d-ac30-75e26b2462c3.webp",
-      "publishedAt": "2026-12-13T06:14:50.800Z"
-    },
-    {
-      "type": "deep-dive",
       "title": "Zero-Downtime PostgreSQL Schema Migrations on 500GB+ Tables",
       "canonicalUrl": "https://xsypher.com/article/zero-downtime-postgresql-schema-migrations-on-500gb-tables",
       "pillar": "Cloud & Infra",
@@ -119,26 +155,6 @@
       "summary": "Where the 914ms actually went, what same-region configuration already fixes, and the exact Docker Compose, PostgreSQL, PgBouncer, and ORM…",
       "image": "https://cdn.xsypher.com/xsypher/articles/2026/10/b2074f8e-26d4-4b91-be20-3e7d06651ddc.webp",
       "publishedAt": "2026-10-25T04:58:02.892Z"
-    },
-    {
-      "type": "deep-dive",
-      "title": "Securing AI Agents: Prompt Injection, MicroVMs, Zero Trust",
-      "canonicalUrl": "https://xsypher.com/article/securing-ai-agents-prompt-injection-microvms-zero-trust",
-      "pillar": "Cybersecurity",
-      "pillarSlug": "cybersecurity",
-      "summary": "Isolate AI agent runtimes in Firecracker microVMs or gVisor, enforce task-scoped Zero Trust tokens, sign Ed25519 approvals, and block outbound…",
-      "image": "https://cdn.xsypher.com/xsypher/articles/2026/10/724f3e60-4b8b-4551-b05f-5e13c1fb9699.webp",
-      "publishedAt": "2026-10-20T02:08:16.007Z"
-    },
-    {
-      "type": "deep-dive",
-      "title": "How to Secure MCP Servers and AI Agents in Production",
-      "canonicalUrl": "https://xsypher.com/article/how-to-secure-mcp-servers-and-ai-agents-in-production",
-      "pillar": "Cybersecurity",
-      "pillarSlug": "cybersecurity",
-      "summary": "Tool poisoning, token passthrough, and unpinned npm installs break agents after launch. Follow this production hardening order to lock down MCP…",
-      "image": "https://cdn.xsypher.com/xsypher/articles/2026/10/a45a2217-dcb6-49b3-8307-64936a221210.webp",
-      "publishedAt": "2026-10-18T06:00:39.939Z"
     }
   ]
 }
