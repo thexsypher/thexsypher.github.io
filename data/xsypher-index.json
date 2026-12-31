@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:20:52.478Z",
+  "generatedAt": "2026-12-31T23:24:47.158Z",
   "source": "https://xsypher.com",
   "tools": [
     {
@@ -36,6 +36,26 @@
     }
   ],
   "publications": [
+    {
+      "type": "breakdown",
+      "title": "Why Inactive Browser Tabs Still Eat Gigabytes of Your RAM",
+      "canonicalUrl": "https://xsypher.com/breakdown/why-inactive-browser-tabs-still-eat-gigabytes-of-your-ram",
+      "pillar": "Systems",
+      "pillarSlug": "systems",
+      "summary": "Chromium-based web browsers retain hundreds of megabytes to multiple gigabytes of physical RAM across inactive background tabs despite dropping…",
+      "image": "https://cdn.xsypher.com/xsypher/media/2026/12/bc88f8c8-28e6-4e70-8124-aab4f1b451e1.webp",
+      "publishedAt": "2026-12-31T18:14:39.463Z"
+    },
+    {
+      "type": "breakdown",
+      "title": "How Payment Apps Stop Double Charges When You Tap Pay Twice",
+      "canonicalUrl": "https://xsypher.com/breakdown/how-payment-apps-stop-double-charges-when-you-tap-pay-twice",
+      "pillar": "Systems",
+      "pillarSlug": "systems",
+      "summary": "Payment systems prevent duplicate charges across unreliable mobile and Wi-Fi networks by pairing client-generated idempotency keys with atomic…",
+      "image": "https://cdn.xsypher.com/xsypher/media/2026/12/54ebcbec-eddd-4167-85c4-114e00adf423.webp",
+      "publishedAt": "2026-12-31T16:07:21.178Z"
+    },
     {
       "type": "breakdown",
       "title": "How One Healthy Docker Container Quietly Crashes Your VPS",
@@ -135,26 +155,6 @@
       "summary": "A 2ms ALTER TABLE can still cause an outage. Use 50ms lock timeouts, NOT VALID constraints, and throttled keyset backfills to migrate 500GB+…",
       "image": "https://cdn.xsypher.com/xsypher/articles/2026/11/5e1e3c03-3be9-4783-901f-acc8f5567815.webp",
       "publishedAt": "2026-11-06T17:24:22.384Z"
-    },
-    {
-      "type": "deep-dive",
-      "title": "xSypher-Stream: Inline eBPF & BPF LSM Kernel Defense for AI Agent Hosts",
-      "canonicalUrl": "https://xsypher.com/article/xsypher-stream-ebpf-bpf-lsm-kernel-defense-for-ai-agents",
-      "pillar": "Cybersecurity",
-      "pillarSlug": "cybersecurity",
-      "summary": "Source-level audit of xSypher-Stream: eBPF CO-RE lineage telemetry, a capability-split C++20 collector, six MITRE ATT&CK rules, and live BPF…",
-      "image": "https://cdn.xsypher.com/xsypher/articles/2026/10/54ccbcc5-dc4d-48bd-a771-458a5d0f2de5.webp",
-      "publishedAt": "2026-10-30T12:47:21.985Z"
-    },
-    {
-      "type": "deep-dive",
-      "title": "Why We Moved from Serverless Postgres to Self-Hosted Docker + PgBouncer (914ms to 2ms p95)",
-      "canonicalUrl": "https://xsypher.com/article/why-we-moved-from-serverless-postgres-to-self-hosted-docker-pgbouncer-914ms-to-2ms-p95",
-      "pillar": "Cloud & Infra",
-      "pillarSlug": "cloud-infra",
-      "summary": "Where the 914ms actually went, what same-region configuration already fixes, and the exact Docker Compose, PostgreSQL, PgBouncer, and ORM…",
-      "image": "https://cdn.xsypher.com/xsypher/articles/2026/10/b2074f8e-26d4-4b91-be20-3e7d06651ddc.webp",
-      "publishedAt": "2026-10-25T04:58:02.892Z"
     }
   ]
 }
