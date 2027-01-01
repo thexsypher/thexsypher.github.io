@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:29:25.248Z",
+  "generatedAt": "2027-01-01T19:43:31.598Z",
   "source": "https://xsypher.com",
   "tools": [
     {
@@ -52,6 +52,16 @@
     }
   ],
   "publications": [
+    {
+      "type": "breakdown",
+      "title": "Why Running a Local AI Model Does Not Automatically Mean Offline",
+      "canonicalUrl": "https://xsypher.com/breakdown/why-running-a-local-ai-model-does-not-automatically-mean-offline",
+      "pillar": "AI Systems",
+      "pillarSlug": "ai",
+      "summary": "Local large language model execution guarantees local tensor computation across .gguf and .safetensors model weights, yet surrounding…",
+      "image": "https://cdn.xsypher.com/xsypher/media/2027/01/4e31490f-c26c-454d-b82c-6e6869b84903.webp",
+      "publishedAt": "2027-01-01T14:35:03.878Z"
+    },
     {
       "type": "breakdown",
       "title": "Why Inactive Browser Tabs Still Eat Gigabytes of Your RAM",
@@ -161,16 +171,6 @@
       "summary": "On December 17, 2026, Perplexity released Perplexity for Engineering for Pro, Max, Enterprise Pro ($34/seat/month), and Enterprise Max…",
       "image": "https://cdn.xsypher.com/xsypher/articles/2026/12/6367cb65-f7de-4c8d-b4ef-2d907b5f631e.webp",
       "publishedAt": "2026-12-18T01:22:31.986Z"
-    },
-    {
-      "type": "deep-dive",
-      "title": "Zero-Downtime PostgreSQL Schema Migrations on 500GB+ Tables",
-      "canonicalUrl": "https://xsypher.com/article/zero-downtime-postgresql-schema-migrations-on-500gb-tables",
-      "pillar": "Cloud & Infra",
-      "pillarSlug": "cloud-infra",
-      "summary": "A 2ms ALTER TABLE can still cause an outage. Use 50ms lock timeouts, NOT VALID constraints, and throttled keyset backfills to migrate 500GB+…",
-      "image": "https://cdn.xsypher.com/xsypher/articles/2026/11/5e1e3c03-3be9-4783-901f-acc8f5567815.webp",
-      "publishedAt": "2026-11-06T17:24:22.384Z"
     }
   ]
 }
