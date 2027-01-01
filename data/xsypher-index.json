@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:24:47.158Z",
+  "generatedAt": "2027-01-01T06:29:25.248Z",
   "source": "https://xsypher.com",
   "tools": [
     {
@@ -33,6 +33,22 @@
       ],
       "image": "https://xsypher.com/tools/jwt-debugger/opengraph-image",
       "publishedAt": "2026-12-28T00:00:00.000Z"
+    },
+    {
+      "type": "tool",
+      "title": "Zero-Log Payload Decoder: Base64, Gzip, PS",
+      "canonicalUrl": "https://xsypher.com/tools/payload-decoder",
+      "category": "Security & Auth",
+      "badge": "ZERO-LOG",
+      "summary": "Peel Base64, URL, Hex, HTML, PowerShell UTF-16LE and Gzip offline in browser RAM. Inspect hex dumps, hashes, entropy and Trojan Source hits — 0…",
+      "capabilities": [
+        "Web Crypto API",
+        "Zero Network Calls",
+        "Client-Side RAM",
+        "Offline Ready"
+      ],
+      "image": "https://xsypher.com/tools/payload-decoder/opengraph-image",
+      "publishedAt": "2026-12-31T00:00:00.000Z"
     }
   ],
   "publications": [
